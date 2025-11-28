@@ -1,0 +1,1 @@
+{'hello': 1, 'this': 1, 'is': 2, 'a': 1, 'sample': 1, 'code': 1, 'which': 1, 'used': 1, 'in': 1, 'frequency': 1, 'analyzer.': 1}
